@@ -1,6 +1,5 @@
-# webDesignSampleProject
-Sample project for learners completing Web Design 4N1122 in Crumlin Youthreach
-
+# Lana Del Rey 
+this is what my website is about
 ## Website Report
 
 ### 1. Structure of a Webpage
@@ -27,17 +26,3 @@ A good website should have the following features:
 - **Consistent style:** The same fonts, colours, and layout style should be used across all pages so the site feels professional and unified.
 - **Fast loading:** Pages should load quickly. Heavy graphics or too many animations can make a website very slow.
 - **Readable text:** Font size, font style, and colour should make reading easy. Using all CAPS or mixing too many styles makes text hard to read.
-
-### 3. Paper-Based vs Computer-Based Systems
-
-Data can be stored and retrieved using either a paper-based system or a computer-based system. Each has its advantages and disadvantages:
-
-| Feature | Paper-Based System | Computer-Based System |
-| --- | --- | --- |
-| Storage space | Takes up physical space (folders, filing cabinets) | Can store thousands of files digitally |
-| Speed of retrieval | Slow - must search through physical files | Fast - use search function to find instantly |
-| Risk of loss | Can be lost, damaged, or destroyed | Can be backed up and protected |
-| Cost | Low initial cost (paper, pens, folders) | Higher initial cost (hardware, software) |
-| Editing data | Must rewrite or use correction fluid | Easy to edit and update at any time |
-
-> *Overall, computer-based systems are more efficient for storing and retrieving large amounts of data, while paper-based systems are simpler and require no technology or power supply.*
